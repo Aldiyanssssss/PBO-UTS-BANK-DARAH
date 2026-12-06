@@ -70,4 +70,11 @@ class Petugas(Pengguna):
     def jabatan(self): return self.__jabatan
 
     def get_role(self):
-        return "PETUGAS"
+        return "PETUGAS_MEDIS"
+
+
+class AdminPMI(Pengguna):
+    """Representasi administrator dengan hak akses tertinggi."""
+
+    def get_role(self):
+        return "ADMIN_PMI"

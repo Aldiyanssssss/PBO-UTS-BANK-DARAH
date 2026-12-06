@@ -41,6 +41,12 @@ class DonorDAOImpl(DonorDAO):
             cur.execute("SELECT * FROM donor ORDER BY tanggal_donor DESC")
             return [self._to_entity(r) for r in cur.fetchall()]
 
+    def find_by_pendonor(self, id_pendonor):
+        with closing(DatabaseConnection.get_connection()) as conn, closing(conn.cursor(dictionary=True)) as cur:
+            cur.execute("SELECT * FROM donor WHERE id_pendonor=%s ORDER BY tanggal_donor DESC",
+                        (id_pendonor,))
+            return [self._to_entity(r) for r in cur.fetchall()]
+
     def find_by_id(self, id_donor):
         with closing(DatabaseConnection.get_connection()) as conn, closing(conn.cursor(dictionary=True)) as cur:
             cur.execute("SELECT * FROM donor WHERE id_donor=%s",(id_donor,))
