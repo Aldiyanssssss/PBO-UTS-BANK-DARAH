@@ -9,7 +9,7 @@ Proyek UAS PBO dengan arsitektur Model, Util, DAO, Report.
 
 ## Akun Admin PMI pertama
 - Username: `admin_pmi`
-- Password awal: `Admin@12345`
+- Password awal: `Admin@1234567890`
 
 ## Registrasi pendonor
 Pendonor memilih menu **Registrasi Pendonor** dari halaman awal. Akun langsung aktif setelah akun dan profil pendonor berhasil tersimpan. Username dan NIK harus unik.
